@@ -1,0 +1,147 @@
+/* Styles du corps de la page */
+body {
+  font-family: Arial, sans-serif;
+  /* police de caractères */
+  max-width: 800px;
+  /* largeur maximale du contenu */
+  margin: 30px auto;
+  /* centrage avec espaces haut/bas */
+  padding: 0 16px;
+  /* espacement intérieur */
+  background-image: linear-gradient(to right, #3b2a2a, #f9f9f9, #3b2a2a);
+  /* placer une image en bac */
+  background-image: url('Gemini_Generated_Image_hf395ihf395ihf39.png');
+  /* fond gris clair */
+  background-size: cover;
+  /* couvrir toute la zone */ 
+  background-attachment: fixed;
+  color: #643a3a;
+  /* couleur du texte */  
+}
+
+/* Titre principal */
+h1 {
+
+  /* police, taille et hauteur de ligne */
+  font-size: 100 px ;
+  text-align: center;
+  /* centrer le titre */
+  margin-bottom: 20px;
+  /* espace en bas */
+}
+
+/* Conteneur principal du quiz */
+#quiz-container {
+  background: #fff;
+  /* fond blanc */
+  border: 1px solid #ddd;
+  /* bordure grise */
+  padding: 16px;
+  /* espacement intérieur */
+  border-radius: 8px;
+  /* coins arrondis */
+}
+
+/* Zone d'affichage de la question */
+#question {
+  font-size: 1.1rem;
+  /* taille du texte */
+  margin-bottom: 12px;
+  /* espace en bas */
+}
+
+/* Conteneur des boutons d'options */
+#options {
+  display: flex;
+  /* utilise flexbox pour l'alignement */
+  flex-direction: column;
+  /* arrange les éléments verticalement */
+  gap: 8px;
+  /* espace entre les boutons */
+  margin-bottom: 12px;
+  /* espace en bas */
+}
+
+/* Style des boutons d'options */
+.opt {
+  padding: 10px;
+  /* espacement intérieur */
+  border: 1px solid #ccc;
+  /* bordure grise */
+  border-radius: 6px;
+  /* coins arrondis */
+  background: #fff;
+  /* fond blanc */
+  cursor: pointer;
+  /* curseur main au survol */
+  text-align: left;
+  /* texte aligné à gauche */
+}
+
+/* Style quand la réponse est correcte */
+.opt.correct {
+  background: #d4f8d4;
+  /* fond vert clair */
+  border-color: #4caf50;
+  /* bordure verte */
+}
+
+/* Style quand la réponse est fausse */
+.opt.wrong {
+  background: #ffd6d6;
+  /* fond rouge clair */
+  border-color: #f44336;
+  /* bordure rouge */
+}
+
+/* Style quand les options sont désactivées */
+.opt.disabled {
+  opacity: 0.7;
+  /* rendre semi-transparent */
+  pointer-events: none;
+  /* empêcher les clics */
+}
+
+/* Conteneur des contrôles (boutons et progression) */
+#controls {
+  display: flex;
+  /* utilise flexbox */
+  justify-content: space-between;
+  /* espacement entre les éléments */
+  align-items: center;
+  /* alignement vertical centré */
+  gap: 8px;
+  /* espace entre les éléments */
+}
+
+/* Style de tous les boutons */
+button {
+  padding: 8px 12px;
+  /* espacement intérieur */
+  border-radius: 6px;
+  /* coins arrondis */
+  border: none;
+  /* pas de bordure */
+  background: #007bff;
+  /* fond bleu */
+  color: #9c4545;
+  /* texte blanc */
+  cursor: pointer;
+  /* curseur main */
+}
+
+/* Style des boutons désactivés */
+button:disabled {
+  background: #9fc7ff;
+  /* fond bleu pâle */
+  cursor: default;
+  /* curseur normal */
+}
+
+/* Zone d'affichage du score final */
+#score {
+  margin-top: 12px;
+  /* espace en haut */
+  font-weight: 700;
+  /* texte en gras */
+}
