@@ -10,7 +10,7 @@ body {
   /* espacement intérieur */
   background-image: linear-gradient(to right, #3b2a2a, #f9f9f9, #3b2a2a);
   /* placer une image en bac */
-  background-image: url('Gemini_Generated_Image_hf395ihf395ihf39.png');
+  background-image: url('background.png');
   /* fond gris clair */
   background-size: cover;
   /* couvrir toute la zone */ 
